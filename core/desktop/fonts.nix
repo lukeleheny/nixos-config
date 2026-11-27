@@ -111,19 +111,19 @@ in
   };
 
   home-manager.users.luke.programs.alacritty.settings.font = {
-    size = 12.0;
+    size = 10.0;
     normal = {
-      family = "VGA";
-      style = "Regular";
+      family = "Monaco Fira Code";
+      style = "Bold";
     };
     bold = {
-      style = "Regular";
+      style = "Bold";
     };
     italic = {
-      style = "Regular";
+      style = "Bold";
     };
     bold_italic = {
-      style = "Regular";
+      style = "Bold";
     };
   };
 
