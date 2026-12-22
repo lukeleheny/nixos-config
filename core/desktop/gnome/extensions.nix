@@ -4,11 +4,8 @@
   users.users.luke.packages = with pkgs.gnomeExtensions; [
     appindicator
     dash-to-dock
+    quarter-windows
   ];
-
-  home-manager.users.luke.home.file.".local/share/gnome-shell/extensions/quarterwindows@troyready.com".source = builtins.fetchGit {
-    url = "https://github.com/troyready/quarterwindows";
-  };
 
   home-manager.users.luke.dconf.settings = {
     "org/gnome/shell" = {
