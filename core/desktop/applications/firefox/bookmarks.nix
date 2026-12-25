@@ -1462,6 +1462,15 @@
         name = "Free VST Plugins";
         url = "https://bedroomproducersblog.com/free-vst-plugins/";
       }
+      {
+        name = "Nixpkgs";
+        url = "https://github.com/NixOS/nixpkgs";
+        keyword = "np";
+      }
+      {
+        name = "SimplePractice";
+        url = "https://secure.simplepractice.com";
+      }
     ];
   };
 }
