@@ -69,7 +69,7 @@ in
       fragment-mono
       hack-font
       inconsolata
-      iosevka
+      iosevka-bin
       jetbrains-mono
       meslo-lg
       monaco
