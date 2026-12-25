@@ -3,7 +3,7 @@
 {
   users.users.luke.packages = with pkgs; [
     android-tools
-    deluge
+    # deluge
     exiftool
     eyedropper
     libva-utils
