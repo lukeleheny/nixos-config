@@ -1180,7 +1180,7 @@
       }
       {
         name = "WeatherStar 4000+";
-        url = "https://weatherstar.netbymatt.com/?hazards-checkbox=true&current-weather-checkbox=true&latest-observations-checkbox=false&hourly-checkbox=false&hourly-graph-checkbox=true&travel-checkbox=false&regional-forecast-checkbox=false&local-forecast-checkbox=false&extended-forecast-checkbox=false&almanac-checkbox=false&spc-outlook-checkbox=false&radar-checkbox=false&settings-wide-checkbox=false&settings-kiosk-checkbox=false&settings-scanLines-checkbox=false&settings-speed-select=1.50&settings-units-select=us&latLonQuery=02906%2C+Providence%2C+RI%2C+USA&latLon=%7B%22lat%22%3A41.8356%2C%22lon%22%3A-71.3923%7D";
+        url = "https://weatherstar.netbymatt.com/?hazards=true&active-warnings=true&current-weather=true&latest-observations=false&hourly=false&hourly-graph=true&travel=false&regional-forecast=false&local-forecast=false&extended-forecast=false&almanac=false&spc-outlook=false&climate=false&radar=false&future-radar=false&kiosk=false&stickyKiosk=false&customTextEnable=false&speed=1.50&viewMode=standard&scanLineMode=auto&units=us&customText=&mediaVolume=0.75&wide=false&portrait=false&enhanced=false&scanLines=false&latLonQuery=null&latLon=null";
         keyword = "ws";
       }
       {
