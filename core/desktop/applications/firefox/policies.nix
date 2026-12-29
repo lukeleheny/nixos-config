@@ -65,10 +65,10 @@
     OfferToSaveLogins = false;
     OverrideFirstRunPage = "";
     PasswordManagerEnabled = false;
-    PictureInPicture = {
-      Enabled = false;
-      Locked = true;
-    };
+    # PictureInPicture = {
+    #   Enabled = false;
+    #   Locked = true;
+    # };
     PrimaryPassword = false;
     SanitizeOnShutdown = {
       Cache = true;
