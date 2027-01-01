@@ -60,6 +60,7 @@
       "media.eme.enabled" = true;
       "media.ffmpeg.vaapi.enabled" = true;
       "media.hardware-video-decoding.force-enabled" = true;
+      "media.videocontrols.picture-in-picture.video-toggle.enabled" = false;
       "media.volume_scale" = config.firefox.volumeScale;
       "mousewheel.default.delta_multiplier_x" = config.firefox.scrollSpeed;
       "mousewheel.default.delta_multiplier_y" = config.firefox.scrollSpeed;
