@@ -1471,6 +1471,10 @@
         name = "SimplePractice";
         url = "https://secure.simplepractice.com";
       }
+      {
+        name = "File Pizza";
+        url = "https://file.pizza/";
+      }
     ];
   };
 }
